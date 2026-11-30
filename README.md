@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Dale 👋
+# Hi, I'm Dale
 
 **BSIT Student · Web and Mobile Developer**
 
@@ -14,7 +14,7 @@
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 <div align="center">
 
