@@ -32,7 +32,7 @@
 
 **Tools**
 
-<img src="https://skillicons.dev/icons?i=git,githubactions&theme=dark" alt="Git, GitHub Actions" />
+<img src="https://skillicons.dev/icons?i=vscode,androidstudio,git,github,figma&theme=dark" alt="VS Code, Android Studio, Git, GitHub, Figma" />
 
 </div>
 
