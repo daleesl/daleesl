@@ -28,7 +28,7 @@
 
 **Backend, Data and ML**
 
-<img src="https://skillicons.dev/icons?i=firebase,fastapi,supabase,postgres,mysql,sklearn&theme=dark" alt="Firebase, FastAPI, Supabase, PostgreSQL, MySQL, scikit-learn" />
+<img src="https://skillicons.dev/icons?i=firebase,fastapi,supabase,postgres,mysql,sklearn&theme=dark" alt="Firebase, FastAPI, Supabase, PostgreSQL, MySQL" />
 
 **Tools**
 
